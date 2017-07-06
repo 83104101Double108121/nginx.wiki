@@ -22,3 +22,17 @@ chown john xx 把文件 xx 的所属者改为john
 
 
 mac nginx ： sudo /usr/local/nginx/sbin/nginx
+
+
+Via .babelrc (Recommended)
+
+{
+  "plugins": [
+    ["transform-runtime", {
+      "helpers": false,
+      "polyfill": false,
+      "regenerator": true,
+      "moduleName": "babel-runtime"
+    }]
+  ]
+}
