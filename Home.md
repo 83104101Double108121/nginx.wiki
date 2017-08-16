@@ -36,3 +36,9 @@ Via .babelrc (Recommended)
     }]
   ]
 }
+
+
+Git update-index --assume-unchanged   /path/file 可以忽略这个修改。从而不用提交到库里面。用于已经追踪的文件
+
+ 如果想恢复该文件，可以用
+    git update-index --no-assume-unchanged /path/file  来恢复跟踪
