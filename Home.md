@@ -45,4 +45,4 @@ Git update-index --assume-unchanged   /path/file 可以忽略这个修改。从�
 
 
 
-git push origin HEAD:refs/heads/feature/dev_1015
+git push origin HEAD:refs/heads/feature/[branchName]
