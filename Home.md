@@ -42,3 +42,7 @@ Git update-index --assume-unchanged   /path/file 可以忽略这个修改。从�
 
  如果想恢复该文件，可以用
     git update-index --no-assume-unchanged /path/file  来恢复跟踪
+
+
+
+git push origin HEAD:refs/heads/feature/dev_1015
